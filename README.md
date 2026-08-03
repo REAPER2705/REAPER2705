@@ -66,13 +66,13 @@ Full Stack Developer • AI Enthusiast • Open Source Contributor
 # 📊 GitHub Statistics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=REAPER2705&show_icons=true&theme=default&hide_border=true&rank_icon=github"/>
-<img height="170" src="https://streak-stats.demolab.com?user=REAPER2705&theme=default&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=REAPER2705&show_icons=true&theme=default&hide_border=true&rank_icon=github&cache_seconds=1800"/>
+<img height="170" src="https://streak-stats.demolab.com?user=REAPER2705&theme=default&hide_border=true&date_format=j%20M%5B%20Y%5D"/>
 </p>
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REAPER2705&layout=compact&theme=default&hide_border=true"/>
-<img height="170" src="https://github-profile-trophy.vercel.app/?username=REAPER2705&theme=flat&no-frame=true&column=3"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REAPER2705&layout=compact&theme=default&hide_border=true&cache_seconds=1800"/>
+<img height="170" src="https://github-profile-trophy.vercel.app/?username=REAPER2705&theme=flat&no-frame=true&column=3&cache_seconds=1800"/>
 </p>
 
 ---
@@ -80,13 +80,10 @@ Full Stack Developer • AI Enthusiast • Open Source Contributor
 # 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=REAPER2705&theme=github-light&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=REAPER2705&theme=github-light&hide_border=true&bg_color=FFFFFF&point=24292F&line=24292F&area=true&area_color=F6F8FA"/>
 </p>
 
 ---
-
-
-
 
 # 🏆 Certifications
 
